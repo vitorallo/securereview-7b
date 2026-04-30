@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local model cache (if anyone runs `hf download` into this folder)
+securereview-7b-mlx-4bit/
+*.safetensors
+*.bin
+*.gguf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
